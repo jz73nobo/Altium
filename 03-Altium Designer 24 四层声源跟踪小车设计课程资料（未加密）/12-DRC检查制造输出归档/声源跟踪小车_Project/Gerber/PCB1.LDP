@@ -1,0 +1,3 @@
+Layer Pairs Export File for PCB: G:\01-【JHP硬件工作室】课程资料(需上传网盘)\07-Altium Designer 24 四层声源跟踪小车设计课程（2024）\03-Altium Designer 24 四层声源跟踪小车设计课程资料（未加密）\12-DRC检查制造输出归档\声源跟踪小车_Project\Gerber\PCB1.PcbDoc
+LayersSetName=Top_Bot_Thru_Holes|DrillFile=pcb1-roundholes.txt|DrillLayers=gtl,g1,g2,gbl
+LayersSetName=Top_Bot_Slot_Holes|DrillFile=pcb1-slotholes.txt|DrillLayers=gtl,g1,g2,gbl

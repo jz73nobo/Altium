@@ -1,0 +1,22 @@
+# ============ Altium Designer 官方自带内容（体积巨大，不纳入版本控制）============
+AD25/
+
+# ============ 日志与工具目录 ============
+Logs/
+.claude/
+
+# ============ Altium 自动生成的备份历史 ============
+History/
+
+# ============ Altium 自动生成的预览文件 ============
+__Previews/
+*.SchDocPreview
+*.PcbDocPreview
+*.SchLibPreview
+*.PcbLibPreview
+
+# ============ Altium 自动生成的项目结构索引 ============
+*.PrjPcbStructure
+
+# ============ Altium 工程运行日志 ============
+Project Logs for */
